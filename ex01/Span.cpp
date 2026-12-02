@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 16:39:16 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/10/15 17:12:43 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/12/02 02:49:46 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ Span& Span::operator=(const Span& other) {
         _n = other._n;
         _numbers = other._numbers;
     }
-    return *this;
+    return (*this);
 }
 
 void Span::addNumber(int value) {

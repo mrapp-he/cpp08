@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 17:50:31 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/10/15 17:50:36 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/12/02 02:51:59 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ public:
     MutantStack& operator=(const MutantStack& other) {
         if (this != &other)
             std::stack<T>::operator=(other);
-        return *this;
+        return (*this);
     }
 	
     iterator begin(void);
